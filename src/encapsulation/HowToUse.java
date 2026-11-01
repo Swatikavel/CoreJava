@@ -27,7 +27,9 @@ package encapsulation;
             us.setEmp_ID(101); // set values using object ref
             us.setDepartmentname("Dell"); // set values using object ref
             System.out.println("Employee ID:" +us.getEmp_Id()); // Print Statement using object ref call getter method
-            System.out.println("Employee Department:" +us.getDepartmentname()); // Print Statement using object ref call getter method
+            System.out.println("Employee Department:" +us.getDepartmentname());// Print Statement using object ref call getter method
+        us.setEmp_ID(202);
+            System.out.println("ID: " +us.getEmp_Id());
         }
     }
 

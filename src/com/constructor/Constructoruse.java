@@ -4,7 +4,7 @@ package com.constructor;
  class Constructoruse {
      String name ;
      int age;
-     Constructoruse(){
+    private Constructoruse(){
         name = "LG";
          age = 45;
      }

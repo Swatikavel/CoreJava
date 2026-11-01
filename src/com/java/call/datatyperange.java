@@ -1,7 +1,4 @@
 package com.java.call;
-
-import java.sql.SQLOutput;
-
 public class datatyperange {
     public static void main(String[] args) {
         System.out.println(Short.MIN_VALUE);

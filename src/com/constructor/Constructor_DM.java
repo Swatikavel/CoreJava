@@ -3,7 +3,7 @@ package com.constructor;
   class Demo {
      String name;
      int age;
-     Demo(String name , int age){
+    Demo(String name , int age){
          this.name = name;
          this.age =age;
          System.out.println(name);

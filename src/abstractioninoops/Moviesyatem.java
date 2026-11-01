@@ -12,6 +12,7 @@ interface Movies {
 interface Slot {
    abstract void Timings();
 }
+
 class payment implements Movietickatebooking, Movies, Slot {
     public void display() {
         System.out.println("First page Display the picture");
