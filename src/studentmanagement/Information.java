@@ -15,46 +15,46 @@ package studentmanagement;
          this.age = age;
      }
 
-     public int getID() {
-         return ID;
-     }
-
-     public String getName() {
-         return name;
-     }
-
-     public String getCourse() {
-         return course;
-     }
-
-     public double getMarks() {
-         return marks;
-     }
-
-     public int getAge() {
-         return age;
-     }
-
-     public void setId() {
-         this.ID = ID;
-     }
-
-     public void setName() {
-         this.name = name;
-     }
-
-     public void setCourse() {
-         this.course = course;
-     }
-
-     public void setMarks() {
-         this.marks = marks;
-     }
-
-     public void setAge() {
-         this.age = age;
-     }
-
+//     public int getID() {
+//         return ID;
+//     }
+//
+//     public String getName() {
+//         return name;
+//     }
+//
+//     public String getCourse() {
+//         return course;
+//     }
+//
+//     public double getMarks() {
+//         return marks;
+//     }
+//
+//     public int getAge() {
+//         return age;
+//     }
+//
+//     public void setId() {
+//         this.ID = ID;
+//     }
+//
+//     public void setName() {
+//         this.name = name;
+//     }
+//
+//     public void setCourse() {
+//         this.course = course;
+//     }
+//
+//     public void setMarks() {
+//         this.marks = marks;
+//     }
+//
+//     public void setAge() {
+//         this.age = age;
+//     }
+//
      public void details() {
          System.out.println("Student ID:" + ID);
          System.out.println("Student Name:" + name);

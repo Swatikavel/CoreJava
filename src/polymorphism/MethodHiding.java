@@ -14,5 +14,6 @@ class Child extends Demo{
     public static void main (String[] args){
         Demo m = new Child();
         m.show();
+       Child.show();
     }
         }

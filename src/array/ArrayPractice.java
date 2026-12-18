@@ -17,6 +17,8 @@ public class ArrayPractice {
                 System.out.println(arr1[i]);
             }
             System.out.println("*************************************");
+            System.out.println(arr1.length);
+
         }
     }
 }

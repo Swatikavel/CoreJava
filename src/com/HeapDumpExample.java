@@ -4,11 +4,11 @@
     import java.util.List;
 
     public class HeapDumpExample {
-        static List<byte[]> list = new ArrayList<>();
+//        static List<byte[]> list = new ArrayList<>();
 
         public static void main(String[] args) {
 
-            while (true) {
+//            while (true) {
 
 //                // Allocate 1 MB of memory
 //                byte[] data = new byte[1024 * 1024];
@@ -26,8 +26,9 @@
 //                    Thread.currentThread().interrupt();
 //                    break;
 //                }
-       }
 
+       //}
+            System.out.println("Heap Dump Program");
         }
 
     }

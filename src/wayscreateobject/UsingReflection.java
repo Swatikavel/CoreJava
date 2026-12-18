@@ -1,7 +1,9 @@
 package wayscreateobject;
 
 class Demo{
-    void disply(){
+    void disply()
+
+    {
         System.out.println("Object Created using Reflection");
     }
 }
