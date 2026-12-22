@@ -22,7 +22,7 @@ public class If_Else_If_Solving {
             } else if (plan.equals("No Trekking")) {
                 System.out.println("No Trekking due to XYZ Reason");
             } else {
-                System.out.println("Invalid plan selection");
+                System.err.println("Invalid plan selection");
             }
         }
     }

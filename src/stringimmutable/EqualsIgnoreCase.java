@@ -1,4 +1,4 @@
-package string_immutable;
+package stringimmutable;
 
 public class EqualsIgnoreCase {
     public static void main(String[] args) {

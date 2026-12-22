@@ -9,7 +9,7 @@ public class If_Statement {
         if (age >=18){
             System.out.println("you cast your vote ");
         }else {
-            System.out.println("you can not  cast your vote ");
+            System.err.println("you can not  cast your vote ");
 
         }
     }
